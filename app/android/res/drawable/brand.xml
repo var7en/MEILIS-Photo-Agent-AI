@@ -1,0 +1,4 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+ <item android:drawable="@drawable/spectrum"/>
+ <item android:left="3dp" android:top="3dp" android:right="3dp" android:bottom="3dp"><bitmap android:src="@drawable/meilis" android:gravity="fill" android:filter="true"/></item>
+</layer-list>

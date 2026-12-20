@@ -1,0 +1,15 @@
+/work/
+*.apk
+*.idsig
+*.jks
+*.keystore
+*.age
+*.agekey
+.env*
+*.log
+.DS_Store
+local.properties
+*.part
+*.gguf
+*.safetensors
+/app/android/assets/reference.png

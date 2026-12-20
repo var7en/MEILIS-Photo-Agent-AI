@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.22)
+project(savi)
+set(CMAKE_POSITION_INDEPENDENT_CODE ON)
+add_compile_options("-ffile-prefix-map=$ENV{HOME}=/builder" "-ffile-prefix-map=${CMAKE_CURRENT_SOURCE_DIR}=/src" "-g0")
+add_subdirectory(${SD} sd)
+add_library(savi SHARED bridge.cpp)
+target_link_libraries(savi stable-diffusion log)

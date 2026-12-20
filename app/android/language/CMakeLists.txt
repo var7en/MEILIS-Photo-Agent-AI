@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.22)
+project(saviagent)
+set(CMAKE_POSITION_INDEPENDENT_CODE ON)
+add_compile_options("-ffile-prefix-map=$ENV{HOME}=/builder" "-ffile-prefix-map=${CMAKE_CURRENT_SOURCE_DIR}=/src" "-g0")
+add_subdirectory(${LLAMA} llama)
+add_library(saviagent SHARED agent.cpp)
+target_link_libraries(saviagent PRIVATE llama log)
+target_link_options(saviagent PRIVATE "-Wl,--exclude-libs,ALL")
